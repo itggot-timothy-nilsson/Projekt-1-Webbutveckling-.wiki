@@ -1,5 +1,5 @@
 
-#2018-02-02
+# 2018-02-02
 
 ## Vad har jag gjort idag?
  * Fixat min header med grid och fixat en ny logo samt lagt till en meny ikon
