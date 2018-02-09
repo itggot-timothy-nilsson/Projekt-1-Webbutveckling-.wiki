@@ -1,4 +1,16 @@
-#2018-02-09
+# 2018-02-09
+
+## Vad har jag gjort idag?
+ * Fixat content div och boka knapp som tar dig till boka delsidan.
+ * Optimerat min css för header boka knappen samt css och grid för boka delsidan.
+
+## Vad har du lärt dig/vad va svårt?
+Jag har lärt mig att använda mig av <a> elementet för att göra en fin länk som jag sedan stylade i css
+Samt att göra så att hela diven blir klickbar och inte bara länken.
+Det var svårt att få att hitta en lösning till att göra hela diven klickbar och inte bara länken. 
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag göra klart min boka sida, samt börja på andra delsidor. Sedan ska jag också göra menyn klickbar så att det går att navigera sig i den. 
 
 # 2018-02-02
 
