@@ -1,3 +1,15 @@
+# 2018-03-02
+
+## Vad har jag gjort idag?
+ * Jag har arbetat med mina andra delsidor utöver min startsida och gjort nästan hela min info sida med både css och html. 
+
+## Vad har du lärt dig/vad va svårt?
+Jag har lärt mig så mycket förutom att snabbare veta vad jag ska göra med både html och css. Inget speciellt var svårt det ändå som var lite krångligt var att jag ville har lite mer whitespace emellan mina info boxar men jag kom snabbt på att detta går att lösa genom att använda padding-top.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag göra klart min hemsida och optimera den så att det funkar att skifta mellan sidorna smidigt. 
+
+
 # 2018-02-09
 
 ## Vad har jag gjort idag?
