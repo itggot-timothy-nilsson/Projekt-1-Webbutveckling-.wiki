@@ -1,3 +1,17 @@
+# 2018-03-16
+
+## Vad har jag gjort idag?
+ * Jag har implementerat stasis och gjort så att jag har en bestämd layout på varje sida.
+ * Jag har gjort så att alla mina css filer är en fil med hjälp av Sass.
+
+## Vad har du lärt dig/vad va svårt?
+Jag har lärt mig att arbeta med stasis och få en layout sida.
+Jag har också lärt mig att göra flera css till en css med Sass. 
+Det var väldigt svårt att få stasis att fungera på grund av förvirring kring <%= yield %>
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag lägga till bilder med hjälp av photoshop.
+
 # 2018-03-02
 
 ## Vad har jag gjort idag?
